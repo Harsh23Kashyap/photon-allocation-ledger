@@ -1,0 +1,770 @@
+[
+  {
+    "seed": 7071,
+    "family": "flat"
+  },
+  {
+    "seed": 7071,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7071,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7071,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7071,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7071,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7072,
+    "family": "flat"
+  },
+  {
+    "seed": 7072,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7072,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7072,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7072,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7072,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7073,
+    "family": "flat"
+  },
+  {
+    "seed": 7073,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7073,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7073,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7073,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7073,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7074,
+    "family": "flat"
+  },
+  {
+    "seed": 7074,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7074,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7074,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7074,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7074,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7075,
+    "family": "flat"
+  },
+  {
+    "seed": 7075,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7075,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7075,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7075,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7075,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7076,
+    "family": "flat"
+  },
+  {
+    "seed": 7076,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7076,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7076,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7076,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7076,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7077,
+    "family": "flat"
+  },
+  {
+    "seed": 7077,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7077,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7077,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7077,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7077,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7078,
+    "family": "flat"
+  },
+  {
+    "seed": 7078,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7078,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7078,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7078,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7078,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7079,
+    "family": "flat"
+  },
+  {
+    "seed": 7079,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7079,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7079,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7079,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7079,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7080,
+    "family": "flat"
+  },
+  {
+    "seed": 7080,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7080,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7080,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7080,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7080,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7081,
+    "family": "flat"
+  },
+  {
+    "seed": 7081,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7081,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7081,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7081,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7081,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7082,
+    "family": "flat"
+  },
+  {
+    "seed": 7082,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7082,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7082,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7082,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7082,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7083,
+    "family": "flat"
+  },
+  {
+    "seed": 7083,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7083,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7083,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7083,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7083,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7084,
+    "family": "flat"
+  },
+  {
+    "seed": 7084,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7084,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7084,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7084,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7084,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7085,
+    "family": "flat"
+  },
+  {
+    "seed": 7085,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7085,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7085,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7085,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7085,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7086,
+    "family": "flat"
+  },
+  {
+    "seed": 7086,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7086,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7086,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7086,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7086,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7087,
+    "family": "flat"
+  },
+  {
+    "seed": 7087,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7087,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7087,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7087,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7087,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7088,
+    "family": "flat"
+  },
+  {
+    "seed": 7088,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7088,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7088,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7088,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7088,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7089,
+    "family": "flat"
+  },
+  {
+    "seed": 7089,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7089,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7089,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7089,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7089,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7090,
+    "family": "flat"
+  },
+  {
+    "seed": 7090,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7090,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7090,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7090,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7090,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7091,
+    "family": "flat"
+  },
+  {
+    "seed": 7091,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7091,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7091,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7091,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7091,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7092,
+    "family": "flat"
+  },
+  {
+    "seed": 7092,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7092,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7092,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7092,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7092,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7093,
+    "family": "flat"
+  },
+  {
+    "seed": 7093,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7093,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7093,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7093,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7093,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7094,
+    "family": "flat"
+  },
+  {
+    "seed": 7094,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7094,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7094,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7094,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7094,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7095,
+    "family": "flat"
+  },
+  {
+    "seed": 7095,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7095,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7095,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7095,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7095,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7096,
+    "family": "flat"
+  },
+  {
+    "seed": 7096,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7096,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7096,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7096,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7096,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7097,
+    "family": "flat"
+  },
+  {
+    "seed": 7097,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7097,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7097,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7097,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7097,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7098,
+    "family": "flat"
+  },
+  {
+    "seed": 7098,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7098,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7098,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7098,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7098,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7099,
+    "family": "flat"
+  },
+  {
+    "seed": 7099,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7099,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7099,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7099,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7099,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7100,
+    "family": "flat"
+  },
+  {
+    "seed": 7100,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7100,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7100,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7100,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7100,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7101,
+    "family": "flat"
+  },
+  {
+    "seed": 7101,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7101,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7101,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7101,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7101,
+    "family": "lognormal"
+  },
+  {
+    "seed": 7102,
+    "family": "flat"
+  },
+  {
+    "seed": 7102,
+    "family": "spectral_decay"
+  },
+  {
+    "seed": 7102,
+    "family": "shared_anchor"
+  },
+  {
+    "seed": 7102,
+    "family": "separate_anchors"
+  },
+  {
+    "seed": 7102,
+    "family": "cancellation"
+  },
+  {
+    "seed": 7102,
+    "family": "lognormal"
+  }
+]

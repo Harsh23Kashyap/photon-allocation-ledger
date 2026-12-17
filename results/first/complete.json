@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "matrices": 192,
+  "conditions": 4608,
+  "channel_argument_moments": 2396160,
+  "monte_carlo_checks": 216,
+  "monte_carlo_channel_checks": 1728,
+  "elapsed_seconds": 1.4474939169886056
+}

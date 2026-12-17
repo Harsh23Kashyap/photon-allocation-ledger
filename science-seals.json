@@ -1,0 +1,17 @@
+{
+  "FINDINGS.md": "71374a9e5e54cf42aeb9cb1344b312510b803fa12dde3084c599171de8a7943a",
+  "STUDY_PROTOCOL.md": "8b956e81cbc3e52d6c90f9f951bcbb3cd5b7e590b718c937fc16b977ddb0c5b4",
+  "research/analyze.py": "04782f6d8efda7b070840d9c6fcfdd9ae67152af7b42295b9c241abc0e6f0a6c",
+  "research/check.py": "4d7690adbc531d19d887aca06640300a231b162ace848879924ca3e58490f3e5",
+  "research/check_analysis.py": "b70b6a8c6a6ab9c96036f5b18d74a21340173a0ff7a437eaf8669ecc68fe2bf8",
+  "research/collect.py": "6b14bbab0c4b1d54172093044cd705c64eff48127e883272bebf58acd07dc542",
+  "results/analysis-first.json": "6cf776c3df713f065b70a47ed209f63ed02a4f30936649a1293997b305e8f988",
+  "results/analysis-independent-first.json": "a9eb9573e1a18a96e853fbe6899316b0faff6ecdcfe61e6380b705d3c99f7fbb",
+  "results/first/cohort.json": "c58d66775f88c8be4afd4f6ed8c3f2d69621ed970ad10561b538bca7b20bb81d",
+  "results/first/complete.json": "6043abc3113a9a57b68992165616116b6b19b6a88814ccc606356fdef21b1221",
+  "results/first/inputs.npz": "23747cb08b640c8eac59666839c65b925a78b9d04cea7506d28ab7052678fe3e",
+  "results/first/manifest.json": "7bfef466b9dc9cbcae3e57fdcf6b490f9aaa423c5d3c53ee4fe4514b150715a2",
+  "results/first/moments.npz": "279a8e5b560b7c5f2a44cadeab3a363388ef08e286326530409555eb24feb4bd",
+  "results/first/monte-carlo.json": "68bbf7f69ce01b034830650316236b0d43ccdd42a7f36a012bfeea6883e60855",
+  "results/independent-first.json": "e334f1bcb390971e3360f39053e2fbb45e905cc2b14ff5ba32b745212ae1ae34"
+}

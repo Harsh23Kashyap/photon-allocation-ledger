@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "primary_matrices": 192,
+  "seed_blocks": 32,
+  "bootstrap_draws": 10000,
+  "secondary_conditions": 8,
+  "all_registered_counts_means_and_interval_checked": true
+}

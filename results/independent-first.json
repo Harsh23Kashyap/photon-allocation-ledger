@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "matrices": 192,
+  "conditions": 4608,
+  "verified_channel_argument_moments": 2396160,
+  "maximum_absolute_moment_difference": 9.992007221626409e-16,
+  "allocation_kkt_and_common_floor_checked": true,
+  "cohort_reconstructed": true,
+  "monte_carlo_channel_checks": 1728,
+  "method": "Independent real/imaginary Gaussian cosine/sine moments, separate seeded input reconstruction and weighted-allocation KKT checks; no collector imports."
+}

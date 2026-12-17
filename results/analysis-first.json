@@ -1,0 +1,355 @@
+{
+  "scope": "Authored fixed-coefficient Gaussian phase-noise diagnostic; no trained optical geometry or measured energy savings.",
+  "primary_channel_envelope_vs_uniform": {
+    "matrices": 192,
+    "mean_relative_reduction": 0.2523685261184873,
+    "gain": 129,
+    "loss": 31,
+    "tie": 32,
+    "seed_block_bootstrap_95": [
+      0.24936659232894126,
+      0.255341692193301
+    ],
+    "by_family": {
+      "flat": {
+        "matrices": 32,
+        "mean_relative_reduction": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "tie": 32
+      },
+      "spectral_decay": {
+        "matrices": 32,
+        "mean_relative_reduction": 0.480682656350775,
+        "gain": 32,
+        "loss": 0,
+        "tie": 0
+      },
+      "shared_anchor": {
+        "matrices": 32,
+        "mean_relative_reduction": 0.6004382709595503,
+        "gain": 32,
+        "loss": 0,
+        "tie": 0
+      },
+      "separate_anchors": {
+        "matrices": 32,
+        "mean_relative_reduction": 0.04023565272664559,
+        "gain": 32,
+        "loss": 0,
+        "tie": 0
+      },
+      "cancellation": {
+        "matrices": 32,
+        "mean_relative_reduction": 0.4755424198361956,
+        "gain": 32,
+        "loss": 0,
+        "tie": 0
+      },
+      "lognormal": {
+        "matrices": 32,
+        "mean_relative_reduction": -0.08268784316224259,
+        "gain": 1,
+        "loss": 31,
+        "tie": 0
+      }
+    }
+  },
+  "strong_control_channel_envelope_vs_mean_sensitivity": {
+    "matrices": 192,
+    "mean_relative_reduction": 0.000263200822715942,
+    "gain": 19,
+    "loss": 45,
+    "tie": 128
+  },
+  "secondary": [
+    {
+      "budget": 32,
+      "rho": 0,
+      "mean_sensitivity": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.22080440853763605,
+          "gain": 131,
+          "loss": 29,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.28333015890732355,
+          "gain": 160,
+          "loss": 0,
+          "tie": 32
+        }
+      },
+      "channel_envelope": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.21961903485236797,
+          "gain": 130,
+          "loss": 30,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.28047872282709646,
+          "gain": 160,
+          "loss": 0,
+          "tie": 32
+        }
+      }
+    },
+    {
+      "budget": 32,
+      "rho": 0.5,
+      "mean_sensitivity": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.16638570641619607,
+          "gain": 139,
+          "loss": 21,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.2820335681729705,
+          "gain": 160,
+          "loss": 0,
+          "tie": 32
+        }
+      },
+      "channel_envelope": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.16458704609922434,
+          "gain": 129,
+          "loss": 31,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.2791809334287417,
+          "gain": 160,
+          "loss": 0,
+          "tie": 32
+        }
+      }
+    },
+    {
+      "budget": 128,
+      "rho": 0,
+      "mean_sensitivity": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.24340316584980412,
+          "gain": 128,
+          "loss": 32,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.2841343125433731,
+          "gain": 160,
+          "loss": 0,
+          "tie": 32
+        }
+      },
+      "channel_envelope": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.24343047775531143,
+          "gain": 129,
+          "loss": 31,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.28037903653696256,
+          "gain": 159,
+          "loss": 1,
+          "tie": 32
+        }
+      }
+    },
+    {
+      "budget": 128,
+      "rho": 0.5,
+      "mean_sensitivity": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.15298081774188296,
+          "gain": 126,
+          "loss": 34,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.2824185629256858,
+          "gain": 160,
+          "loss": 0,
+          "tie": 32
+        }
+      },
+      "channel_envelope": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.14855506669175544,
+          "gain": 108,
+          "loss": 52,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.2786604313084154,
+          "gain": 159,
+          "loss": 1,
+          "tie": 32
+        }
+      }
+    },
+    {
+      "budget": 512,
+      "rho": 0,
+      "mean_sensitivity": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.25165376468271794,
+          "gain": 129,
+          "loss": 31,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.28424324927117706,
+          "gain": 160,
+          "loss": 0,
+          "tie": 32
+        }
+      },
+      "channel_envelope": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.2523685261184873,
+          "gain": 129,
+          "loss": 31,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.2802197284713921,
+          "gain": 159,
+          "loss": 1,
+          "tie": 32
+        }
+      }
+    },
+    {
+      "budget": 512,
+      "rho": 0.5,
+      "mean_sensitivity": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.14914477438748844,
+          "gain": 121,
+          "loss": 39,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.2824016809245398,
+          "gain": 160,
+          "loss": 0,
+          "tie": 32
+        }
+      },
+      "channel_envelope": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.14386831193210767,
+          "gain": 106,
+          "loss": 54,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.27837474396886097,
+          "gain": 159,
+          "loss": 1,
+          "tie": 32
+        }
+      }
+    },
+    {
+      "budget": 2048,
+      "rho": 0,
+      "mean_sensitivity": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.2539377647534034,
+          "gain": 129,
+          "loss": 31,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.2842644460671164,
+          "gain": 160,
+          "loss": 0,
+          "tie": 32
+        }
+      },
+      "channel_envelope": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.254792057884888,
+          "gain": 129,
+          "loss": 31,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.28017087628538634,
+          "gain": 159,
+          "loss": 1,
+          "tie": 32
+        }
+      }
+    },
+    {
+      "budget": 2048,
+      "rho": 0.5,
+      "mean_sensitivity": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.1481548857330892,
+          "gain": 120,
+          "loss": 40,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.2823899194152672,
+          "gain": 160,
+          "loss": 0,
+          "tie": 32
+        }
+      },
+      "channel_envelope": {
+        "worst": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.14265289501424716,
+          "gain": 105,
+          "loss": 55,
+          "tie": 32
+        },
+        "mean": {
+          "matrices": 192,
+          "mean_relative_reduction": 0.2782927823333767,
+          "gain": 159,
+          "loss": 1,
+          "tie": 32
+        }
+      }
+    }
+  ]
+}
