@@ -2,6 +2,9 @@
 from pathlib import Path
 import shutil,hashlib,json
 root=Path(__file__).resolve().parents[1];out=root/'_site'
+page=(root/'site/page.html').read_text().replace('{{STYLE}}',(root/'site/style.css').read_text()).replace('{{INFRA}}',(root/'site/infra.html').read_text())
+assert '{{STYLE}}' not in page and '{{INFRA}}' not in page
+(root/'site/index.html').write_text(page)
 if out.exists():shutil.rmtree(out)
 out.mkdir()
 files=['index.html','app.mjs']
