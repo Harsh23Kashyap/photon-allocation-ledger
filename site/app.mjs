@@ -43,17 +43,57 @@ function render(){if(!catalog)return;stopTrace();controls();$('case-detail').hid
   $('metrics').innerHTML=catalog.policies.map((p,i)=>`<div class="metric"><span>${p}</span><strong>${number(worst[i])}</strong><span class="fine">Worst normalized expected MSE</span></div>`).join('');plots();
   const url=new URL(location.href);url.search=new URLSearchParams({case:state.id,N:catalog.budgets[state.budget],rho:catalog.rhos[state.rho],channel:state.channel+1}).toString();if(state.opened)url.hash='desk';history.replaceState(null,'',url);
 }
-async function choose(id){const row=catalog.cohort.find(c=>c.id===id);if(!row)return;const ticket=++requestId;state.id=id;current=null;render();$('case-error').hidden=true;try{const data=await checked('cases/'+id+'.json');if(ticket!==requestId)return;if(data.id!==id||data.exact_normalized_mse.length!==4)throw Error('Case shape differs');current=data;render();}catch(error){if(ticket!==requestId)return;$('case-error').hidden=false;$('case-error-copy').textContent=error.message+'; no selected scientific result is available.';}}
+async function choose(id, retrying = false) {
+  const row = catalog.cohort.find(c => c.id === id);
+  if (!row) return;
+  const retry = $('retry-case');
+  if (retrying && retry.getAttribute('aria-disabled') === 'true') return;
+  if (retrying) retry.setAttribute('aria-disabled', 'true');
+  const ticket = ++requestId;
+  state.id = id;
+  current = null;
+  render();
+  if (!retrying) $('case-error').hidden = true;
+  try {
+    const data = await checked('cases/' + id + '.json');
+    if (ticket !== requestId) return;
+    if (data.id !== id || data.exact_normalized_mse.length !== 4) throw Error('Case shape differs');
+    current = data;
+    render();
+    if (document.activeElement === retry) {
+      const title = $('case-title');
+      title.tabIndex = -1;
+      title.focus();
+    }
+    $('case-error').hidden = true;
+  } catch (error) {
+    if (ticket !== requestId) return;
+    $('case-error').hidden = false;
+    $('case-error-copy').textContent = error.message + '; no selected scientific result is available.';
+  } finally {
+    if (retrying) retry.removeAttribute('aria-disabled');
+  }
+}
 function fullAudit(){const a=catalog.analysis.primary_channel_envelope_vs_uniform;$('strong-result').textContent='Against the stronger mean-sensitivity control, the average advantage is only 0.026%. The failures are part of the result.';$('opening-result').innerHTML=`<strong>${percent(a.mean_relative_reduction)}</strong><p>average reduction in the registered worst-channel metric versus uniform allocation.</p><p class="losses"><b>${a.gain} gains · ${a.loss} losses · ${a.tie} ties</b><br>192 authored matrices, budget 512, independent phase noise.</p>`;
   $('audit-content').innerHTML=table(['Family','Mean relative reduction','Gain','Loss','Tie'],Object.entries(a.by_family).map(([name,v])=>[nice(name),percent(v.mean_relative_reduction),v.gain,v.loss,v.tie]))+`<p>Registered primary mean: ${percent(a.mean_relative_reduction)}; seed-block 95% interval [${percent(a.seed_block_bootstrap_95[0])}, ${percent(a.seed_block_bootstrap_95[1])}]. All 4,608 conditions and 2,396,160 moments passed separate real/imaginary verification. All 1,728 registered Monte Carlo channel checks met their prospective tolerance.</p>`;
 }
-async function load(){current=null;$('open').disabled=true;$('load-error').hidden=true;$('desk').hidden=true;try{const r=await fetch('data/hashes.json',{cache:'no-store'});if(!r.ok)throw Error(`HTTP ${r.status} for evidence hashes`);hashes=await r.json();catalog=await checked('catalog.json');if(catalog.cohort.length!==192)throw Error('Cohort is incomplete');const query=new URLSearchParams(location.search);state.id=catalog.cohort.some(c=>c.id===query.get('case'))?query.get('case'):catalog.default;const b=catalog.budgets.indexOf(Number(query.get('N'))),h=catalog.rhos.indexOf(Number(query.get('rho')));if(b>=0)state.budget=b;if(h>=0)state.rho=h;const channel=Number(query.get('channel'));if(channel>=1&&channel<=8)state.channel=channel-1;state.opened=location.hash==='#desk';fullAudit();$('open').disabled=false;await choose(state.id);}catch(error){catalog=null;current=null;$('load-error').hidden=false;$('load-error-copy').textContent=error.message;$('opening-result').textContent='No checked finding is available.';$('strong-result').textContent='';$('export').disabled=true;}}
+function resumeAfterRetry(retry) {
+  if (document.activeElement !== retry) return;
+  const title = document.querySelector('h1');
+  title.tabIndex = -1;
+  title.focus();
+}
+async function load(retrying = false) {
+ const retry = $('retry');
+ if (retry.getAttribute('aria-disabled') === 'true') return;
+ if (retrying) retry.setAttribute('aria-disabled', 'true');
+ current=null;$('open').disabled=true;if(!retrying)$('load-error').hidden=true;$('desk').hidden=true;try{const r=await fetch('data/hashes.json',{cache:'no-store'});if(!r.ok)throw Error(`HTTP ${r.status} for evidence hashes`);hashes=await r.json();catalog=await checked('catalog.json');if(catalog.cohort.length!==192)throw Error('Cohort is incomplete');const query=new URLSearchParams(location.search);state.id=catalog.cohort.some(c=>c.id===query.get('case'))?query.get('case'):catalog.default;const b=catalog.budgets.indexOf(Number(query.get('N'))),h=catalog.rhos.indexOf(Number(query.get('rho')));if(b>=0)state.budget=b;if(h>=0)state.rho=h;const channel=Number(query.get('channel'));if(channel>=1&&channel<=8)state.channel=channel-1;state.opened=location.hash==='#desk';fullAudit();$('open').disabled=false;await choose(state.id);resumeAfterRetry(retry);$('load-error').hidden=true;}catch(error){catalog=null;current=null;$('load-error').hidden=false;$('load-error-copy').textContent=error.message;$('opening-result').textContent='No checked finding is available.';$('strong-result').textContent='';$('export').disabled=true;}finally{retry.removeAttribute('aria-disabled');}}
 function navigate(direction){const rows=filtered(),i=rows.findIndex(c=>c.id===state.id);if(rows[i+direction])choose(rows[i+direction].id);}
 function exportCase(){if(!current)return;const payload={source:catalog.source,scope:catalog.scope,case_sha256:hashes['cases/'+state.id+'.json'],selection:{case:state.id,budget:catalog.budgets[state.budget],rho:catalog.rhos[state.rho],channel:state.channel+1},coefficient_map:current.matrix_real.map((r,k)=>r.map((v,p)=>[v,current.matrix_imag[k][p]])),allocations:current.allocations,normalized_mse:current.exact_normalized_mse[state.budget][state.rho],note};const link=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)+'\n'],{type:'application/json'}));link.href=url;link.download=`photon-ledger-${state.id}.json`;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('note-status').textContent='Exported the selected assumptions, full curves, allocations, coefficients and your note.';}
 document.addEventListener('click',event=>{const button=event.target.closest('button');if(!button)return;
  if(button.dataset.case){choose(button.dataset.case);return;}if(button.dataset.family){state.family=button.dataset.family;state.search='';const rows=filtered();if(rows.length)choose(rows[0].id);else{current=null;render();}return;}
  for(const key of ['budget','rho','channel'])if(button.dataset[key]!==undefined){state[key]=Number(button.dataset[key]);render();return;}
- const actions={open:()=>{state.opened=true;render();$('desk').focus();},reset:()=>{Object.assign(state,{budget:2,rho:0,channel:0,family:'all',search:''});choose(catalog.default);},'previous-case':()=>navigate(-1),'next-case':()=>navigate(1),retry:load,'retry-case':()=>choose(state.id),play:()=>traceTimer?stopTrace():trace(),'save-note':()=>{try{localStorage.setItem('photon-ledger:note',note);$('note-status').textContent='Saved on this device.';}catch{$('note-status').textContent='Local saving failed. Export your current note instead.';}},'clear-note':()=>{undo=note;note='';$('note').value='';try{localStorage.removeItem('photon-ledger:note');}catch{}$('undo-note').disabled=false;$('note-status').textContent='Cleared. Undo is available.';},'undo-note':()=>{if(undo===null)return;note=undo;undo=null;$('note').value=note;$('undo-note').disabled=true;try{localStorage.setItem('photon-ledger:note',note);}catch{}$('note-status').textContent='Previous note restored.';},export:exportCase};actions[button.id]?.();});
+ const actions={open:()=>{state.opened=true;render();$('desk').focus();},reset:()=>{Object.assign(state,{budget:2,rho:0,channel:0,family:'all',search:''});choose(catalog.default);},'previous-case':()=>navigate(-1),'next-case':()=>navigate(1),retry:()=>load(true),'retry-case':()=>choose(state.id,true),play:()=>traceTimer?stopTrace():trace(),'save-note':()=>{try{localStorage.setItem('photon-ledger:note',note);$('note-status').textContent='Saved on this device.';}catch{$('note-status').textContent='Local saving failed. Export your current note instead.';}},'clear-note':()=>{undo=note;note='';$('note').value='';try{localStorage.removeItem('photon-ledger:note');}catch{}$('undo-note').disabled=false;$('note-status').textContent='Cleared. Undo is available.';},'undo-note':()=>{if(undo===null)return;note=undo;undo=null;$('note').value=note;$('undo-note').disabled=true;try{localStorage.setItem('photon-ledger:note',note);}catch{}$('note-status').textContent='Previous note restored.';},export:exportCase};actions[button.id]?.();});
 document.addEventListener('input',event=>{if(event.target.id==='note')note=event.target.value;if(event.target.id==='search'){state.search=event.target.value;const rows=filtered();if(rows.length)choose(rows[0].id);else{requestId++;current=null;render();}}});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stopTrace();});matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change',stopTrace);
 function observe(){observer?.disconnect();observer=new IntersectionObserver(entries=>{if(!entries[0].isIntersecting)stopTrace();});observer.observe($('flow'));}
