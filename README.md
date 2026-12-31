@@ -1,5 +1,7 @@
 # Photon Ledger
 
+[Study website](https://harsh23kashyap.github.io/photon-allocation-ledger/)
+
 A workbench for reviewing encoder photon-allocation tradeoffs under a fixed-coefficient Gaussian phase-noise model. It extends a resource-allocation question in Eq. (16) of Rahman, Shen and Ozcan, [*Universal Function Approximation via Diffractive Optical Processors: Physical Limits, Error Bounds, and Learnability*](https://arxiv.org/abs/2608.04582v1).
 
 The application compares where three policies spend a matched budget, which outputs benefit, which lose, and how the answer changes with the photon budget and phase-noise assumption. It uses saved first-run moments and exports the selected coefficients, allocations, curves, assumptions and a local review note.
